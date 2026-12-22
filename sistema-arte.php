@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Sistema Arte
- * Description: Sistema de gerenciamento de demandas de arte com formulário público, lista de pendências e quadro Kanban no WordPress.
- * Version: 1.2.0
+ * Description: Sistema de gerenciamento de demandas de arte com formulário público, lista de pendências e quadro Kanban no WordPress. [Sistema-Arte]
+ * Version: 2.0.0
  * Author: Marco Antonio Vivas
  * Text Domain: sistema-arte
  * Domain Path: /languages
@@ -902,19 +902,6 @@ final class Sistema_Arte_Plugin {
 		ob_start();
 		?>
 		<div class="arte-shell">
-			<div class="arte-hero">
-				<div class="arte-hero__icon">
-					<?php echo $this->get_icon( 'palette' ); ?>
-				</div>
-				<div class="arte-hero__copy">
-					<h2><?php esc_html_e( 'Sistema de Demandas de Arte', 'sistema-arte' ); ?></h2>
-					<p><?php esc_html_e( 'Solicite materiais gráficos, artes digitais e acompanhe o andamento das suas solicitações.', 'sistema-arte' ); ?></p>
-				</div>
-				<div class="arte-hero__graphic" aria-hidden="true">
-					<?php echo $this->get_icon( 'paintbrush' ); ?>
-				</div>
-			</div>
-
 			<?php $this->render_form_notice(); ?>
 
 			<div class="arte-grid">
@@ -1053,19 +1040,6 @@ final class Sistema_Arte_Plugin {
 										</div>
 									</label>
 									<div class="arte-upload__file-list"></div>
-								</div>
-							</div>
-
-							<!-- Bloco Informativo de Observações -->
-							<div class="arte-note">
-								<div class="arte-note__icon"><?php echo $this->get_icon( 'info' ); ?></div>
-								<div class="arte-note__content">
-									<h4 class="arte-note__title"><?php esc_html_e( 'Observações importantes', 'sistema-arte' ); ?></h4>
-									<ul class="arte-note__list">
-										<li><?php esc_html_e( 'As solicitações entram na fila de produção com status "Demanda".', 'sistema-arte' ); ?></li>
-										<li><?php esc_html_e( 'Você pode editar suas solicitações na lista ao lado enquanto estiverem pendentes.', 'sistema-arte' ); ?></li>
-										<li><?php esc_html_e( 'Você pode acompanhar todo o progresso na página "Acompanhar Demandas".', 'sistema-arte' ); ?></li>
-									</ul>
 								</div>
 							</div>
 
@@ -1361,19 +1335,6 @@ final class Sistema_Arte_Plugin {
 		ob_start();
 		?>
 		<div class="arte-shell">
-			<div class="arte-hero">
-				<div class="arte-hero__icon">
-					<?php echo $this->get_icon( 'palette' ); ?>
-				</div>
-				<div class="arte-hero__copy">
-					<h2><?php esc_html_e( 'Acompanhar Minhas Demandas', 'sistema-arte' ); ?></h2>
-					<p><?php esc_html_e( 'Consulte o status das suas solicitações de arte e baixe os arquivos prontos.', 'sistema-arte' ); ?></p>
-				</div>
-				<div class="arte-hero__graphic" aria-hidden="true">
-					<?php echo $this->get_icon( 'paintbrush' ); ?>
-				</div>
-			</div>
-
 			<div class="arte-card arte-tracking-card">
 				<div class="arte-card__body">
 					<form method="get" class="arte-search-form">
